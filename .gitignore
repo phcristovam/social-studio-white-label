@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+shots/
+*.log
+.DS_Store
+Thumbs.db
+data/videos/
+
+# instalação do cliente (gerado pelo assistente)
+brand/marca.json
+brand/pillars.json
+web/assets/marca/
+data/

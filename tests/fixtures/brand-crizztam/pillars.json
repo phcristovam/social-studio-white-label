@@ -1,0 +1,698 @@
+{
+  "estrutura": {
+    "nome": "Estrutura, não postagem",
+    "resumo": "O problema raramente é falta de conteúdo. É o caminho entre anúncio, página, atendimento e CRM.",
+    "dor": "Postar todo dia e o telefone continuar quieto.",
+    "insight": "Conteúdo sozinho não vende. O que vende é o caminho entre o anúncio, a página, o atendimento e o CRM.",
+    "ganchos": [
+      "{tema}: o problema raramente é a postagem",
+      "Antes de postar mais, olhe para isto: {tema}",
+      "Estrutura, não postagem: {tema}",
+      "O que acontece depois do clique? {tema}",
+      "Antes de investir mais: {tema}",
+      "{tema}: onde o caminho se perde"
+    ],
+    "pontos": [
+      {
+        "t": "Lead que chega e some",
+        "x": "Sem resposta rápida e sem registro, o lead esfria. Não é falta de alcance, é falta de processo."
+      },
+      {
+        "t": "Canal sem destino",
+        "x": "Todo anúncio e todo post precisa levar a algum lugar: uma página, um WhatsApp, um formulário. Sem destino, é só barulho."
+      },
+      {
+        "t": "Atendimento sem dono",
+        "x": "Quem responde, em quanto tempo e com qual texto? Se ninguém sabe dizer, o funil tem um buraco."
+      },
+      {
+        "t": "CRM como memória",
+        "x": "Sem CRM, a empresa esquece quem pediu preço, quem sumiu e quem já comprou."
+      },
+      {
+        "t": "Rastreamento desde o dia 1",
+        "x": "Se você não sabe de onde veio o lead, não sabe onde investir o próximo real."
+      },
+      {
+        "t": "Ajuste contínuo",
+        "x": "Estrutura boa não é entregue e esquecida. Ela é medida e ajustada com dados."
+      }
+    ],
+    "temas": [
+      "Leads que somem depois do primeiro contato",
+      "Postar todo dia sem retorno",
+      "O caminho entre anúncio e venda",
+      "Quando o problema não é o conteúdo"
+    ],
+    "hashtags": [
+      "#marketingdeperformance",
+      "#funildevendas",
+      "#estruturacomercial",
+      "#pequenasempresas"
+    ],
+    "dores": [
+      "Postar todo dia e o telefone continuar quieto.",
+      "O anúncio funciona, o clique chega, e ninguém sabe o que acontece depois.",
+      "Cada canal vai para um lado e nenhum leva a uma venda."
+    ],
+    "mitos": [
+      {
+        "mito": "Mais conteúdo traz mais clientes.",
+        "verdade": "Sem caminho até o atendimento, conteúdo só gera curtida."
+      },
+      {
+        "mito": "O problema é o algoritmo.",
+        "verdade": "Muitas vezes o problema está depois do clique: página, resposta e registro."
+      }
+    ],
+    "cenas": [
+      "Imagine uma clínica que anuncia, recebe o contato e responde só no dia seguinte.",
+      "Imagine uma loja com anúncio bom, página lenta e WhatsApp sem dono."
+    ],
+    "perguntas": [
+      "Todo anúncio leva a um destino claro?",
+      "Alguém responde o lead no mesmo dia?",
+      "Você sabe de onde veio o último cliente?"
+    ],
+    "buscas": [
+      "marketing digital pequenas empresas",
+      "funil de vendas empresas"
+    ],
+    "arte": "funil",
+    "fluxo": [
+      "Anúncio",
+      "Página",
+      "Atendimento",
+      "CRM"
+    ]
+  },
+  "performance": {
+    "nome": "Tráfego pago que se mede",
+    "resumo": "Anúncio bom se mede por custo por lead e custo por venda, não por curtida.",
+    "dor": "Investir em anúncio e não saber qual campanha traz cliente.",
+    "insight": "Anúncio bom é o que se mede por custo por lead e custo por venda, não por curtida.",
+    "ganchos": [
+      "{tema}: a conta que quase ninguém faz",
+      "O que olhar antes de aumentar a verba: {tema}",
+      "Tráfego pago sem achismo: {tema}",
+      "Verba não é o gargalo: {tema}",
+      "{tema}: o que o relatório de anúncios não mostra",
+      "Antes de mexer na campanha: {tema}"
+    ],
+    "pontos": [
+      {
+        "t": "Meça o que importa",
+        "x": "Curtida e alcance ajudam, mas a conta fecha em custo por lead e custo por venda."
+      },
+      {
+        "t": "Uma oferta por campanha",
+        "x": "Campanha que tenta falar com todo mundo não fala com ninguém. Defina quem e o que oferecer."
+      },
+      {
+        "t": "A página decide",
+        "x": "Anúncio bom com página lenta ou confusa desperdiça verba. O clique só vira lead se a página cumpre a promessa."
+      },
+      {
+        "t": "Teste com método",
+        "x": "Mude uma coisa por vez: criativo, público ou oferta. Assim você sabe o que funcionou."
+      },
+      {
+        "t": "Pixel e eventos no lugar",
+        "x": "Sem Pixel, GA4 e eventos configurados, a plataforma otimiza no escuro."
+      },
+      {
+        "t": "Verba segue o dado",
+        "x": "Corte o que não converte e reforce o que traz lead qualificado."
+      }
+    ],
+    "temas": [
+      "Custo por lead x curtidas",
+      "Por que sua campanha não converte",
+      "Página lenta queimando verba",
+      "Como testar criativos sem se perder"
+    ],
+    "hashtags": [
+      "#trafegopago",
+      "#googleads",
+      "#metaads",
+      "#custoporlead"
+    ],
+    "dores": [
+      "Investir em anúncio sem saber qual deles trouxe cliente.",
+      "Pagar por clique e perder o contato na primeira mensagem.",
+      "Mexer na verba toda semana sem entender o que mudou."
+    ],
+    "mitos": [
+      {
+        "mito": "Mais verba resolve.",
+        "verdade": "Verba maior em um caminho furado só aumenta o furo."
+      },
+      {
+        "mito": "Clique barato é clique bom.",
+        "verdade": "O que vale é o clique que vira conversa e a conversa que vira venda."
+      }
+    ],
+    "cenas": [
+      "Imagine um anúncio que gera cliques e uma página que não diz o que fazer em seguida.",
+      "Imagine duas campanhas, uma com formulário curto e outra com cinco campos, e ninguém comparando."
+    ],
+    "perguntas": [
+      "Você sabe qual anúncio trouxe o último cliente?",
+      "O rastreamento foi testado depois de ligado?",
+      "Quem recebe o contato sabe de qual campanha ele veio?"
+    ],
+    "buscas": [
+      "tráfego pago Meta Ads Google Ads",
+      "anúncios online custo por lead"
+    ],
+    "arte": "alvo",
+    "fluxo": [
+      "Anúncio",
+      "Clique",
+      "Página",
+      "Contato"
+    ]
+  },
+  "crm": {
+    "nome": "CRM que o time usa",
+    "resumo": "CRM não é um software a mais. É a memória comercial da empresa.",
+    "dor": "Contatos espalhados em planilha, WhatsApp e na cabeça do vendedor.",
+    "insight": "CRM não é um software a mais, é a memória comercial da empresa.",
+    "ganchos": [
+      "{tema}: o que muda com um CRM bem montado",
+      "CRM na prática: {tema}",
+      "Vendas sem esquecimento: {tema}",
+      "Quem lembra do lead? {tema}",
+      "{tema}: o que a planilha não faz",
+      "Vendas sem esquecimento começam aqui: {tema}"
+    ],
+    "pontos": [
+      {
+        "t": "Um funil, etapas claras",
+        "x": "Do primeiro contato ao fechamento, cada lead tem uma etapa visível. Ninguém fica perdido."
+      },
+      {
+        "t": "Origem registrada",
+        "x": "Saber se o lead veio do Google, do Instagram ou de indicação muda onde você investe."
+      },
+      {
+        "t": "Follow-up com dono",
+        "x": "Todo lead tem um responsável e uma próxima ação com data."
+      },
+      {
+        "t": "Painel que responde",
+        "x": "Quantos leads entraram, quantos avançaram e onde travam. Em uma tela só."
+      },
+      {
+        "t": "Integrado ao resto",
+        "x": "CRM conectado a anúncio, página e WhatsApp elimina digitação e esquecimento."
+      },
+      {
+        "t": "Simples para o time",
+        "x": "A melhor ferramenta é a que o time abre todo dia. Simplicidade vence."
+      }
+    ],
+    "temas": [
+      "Planilha não é CRM",
+      "Follow-up que ninguém esquece",
+      "Qual funil sua equipe precisa",
+      "Painel de vendas sem complicação"
+    ],
+    "hashtags": [
+      "#crm",
+      "#gestaocomercial",
+      "#funildevendas",
+      "#vendas"
+    ],
+    "dores": [
+      "Contatos espalhados em planilha, WhatsApp e na cabeça do vendedor.",
+      "O cliente pediu preço, o vendedor esqueceu, e o lead foi para o concorrente.",
+      "Ninguém sabe em que etapa cada negociação está."
+    ],
+    "mitos": [
+      {
+        "mito": "CRM é só para empresa grande.",
+        "verdade": "Quanto menor o time, mais cada contato perdido pesa."
+      },
+      {
+        "mito": "Planilha organizada resolve.",
+        "verdade": "Planilha não avisa quando um lead esfria."
+      }
+    ],
+    "cenas": [
+      "Imagine um vendedor que atende dez contatos no dia e lembra de sete.",
+      "Imagine uma equipe em que dois vendedores ligam para o mesmo cliente."
+    ],
+    "perguntas": [
+      "Cada lead tem um responsável e uma etapa?",
+      "Existe lembrete para o próximo contato?",
+      "Se o vendedor sair hoje, o histórico fica?"
+    ],
+    "buscas": [
+      "CRM vendas pequenas empresas",
+      "gestão de leads CRM"
+    ],
+    "arte": "rede",
+    "fluxo": [
+      "Lead",
+      "Registro",
+      "Follow-up",
+      "Venda"
+    ]
+  },
+  "ia-whatsapp": {
+    "nome": "IA no atendimento",
+    "resumo": "Assistente bem desenhado responde, qualifica, agenda e passa para a equipe na hora certa.",
+    "dor": "Cliente chama à noite e só recebe resposta no dia seguinte.",
+    "insight": "Um assistente de IA bem desenhado responde, qualifica e agenda, e passa para a equipe no momento certo.",
+    "ganchos": [
+      "{tema}: o que uma IA bem feita resolve",
+      "IA no atendimento: {tema}",
+      "Atendimento que não espera: {tema}",
+      "Quem responde às 22h? {tema}",
+      "{tema}: o atendimento que não dorme",
+      "IA no WhatsApp sem perder o toque humano: {tema}"
+    ],
+    "pontos": [
+      {
+        "t": "Resposta imediata",
+        "x": "Quem responde primeiro costuma levar a conversa. A IA cobre o horário em que a equipe não está."
+      },
+      {
+        "t": "Qualifica antes de passar",
+        "x": "Pergunta o que importa, como necessidade e prazo, para a equipe receber o lead mais preparado."
+      },
+      {
+        "t": "Agenda sem idas e vindas",
+        "x": "Confirma horário e lembra o cliente, o que reduz falta e retrabalho."
+      },
+      {
+        "t": "Sabe a hora de passar",
+        "x": "Assunto delicado ou cliente pronto para fechar vai para uma pessoa, com o histórico junto."
+      },
+      {
+        "t": "Treinada no seu negócio",
+        "x": "Responde com as suas regras, serviços e preços, não com improviso."
+      },
+      {
+        "t": "Não substitui gente",
+        "x": "A IA tira o trabalho repetitivo. O relacionamento continua humano."
+      }
+    ],
+    "temas": [
+      "Atendimento fora do horário",
+      "IA que qualifica lead",
+      "Agendamento automático no WhatsApp",
+      "Quando passar a conversa para um humano"
+    ],
+    "hashtags": [
+      "#inteligenciaartificial",
+      "#whatsappbusiness",
+      "#chatbot",
+      "#atendimento"
+    ],
+    "dores": [
+      "Cliente chama à noite e só recebe resposta no dia seguinte.",
+      "O WhatsApp vira fila e a mesma pergunta é respondida vinte vezes.",
+      "Atendimento que depende de uma pessoa só."
+    ],
+    "mitos": [
+      {
+        "mito": "IA no atendimento afasta o cliente.",
+        "verdade": "Resposta rápida e correta aproxima. O que afasta é o silêncio."
+      },
+      {
+        "mito": "Um robô responde tudo.",
+        "verdade": "A IA resolve o repetitivo e chama uma pessoa quando o caso pede."
+      }
+    ],
+    "cenas": [
+      "Imagine um cliente que pergunta o horário às dez da noite e recebe a resposta em segundos.",
+      "Imagine uma recepção que passa a manhã repetindo preço, endereço e horário."
+    ],
+    "perguntas": [
+      "Quanto tempo o primeiro contato espera por resposta?",
+      "As perguntas repetidas já têm resposta pronta?",
+      "A IA sabe quando passar para uma pessoa?"
+    ],
+    "buscas": [
+      "WhatsApp Business inteligência artificial atendimento",
+      "chatbot IA atendimento empresas"
+    ],
+    "arte": "chat",
+    "fluxo": [
+      "Mensagem",
+      "IA",
+      "Pessoa",
+      "Venda"
+    ]
+  },
+  "automacao": {
+    "nome": "Automações de marketing",
+    "resumo": "Automatizar o que consome tempo para a equipe focar em vender e atender.",
+    "dor": "A equipe gasta horas copiando dado de um lugar para outro.",
+    "insight": "Automação boa tira do caminho a tarefa repetitiva e deixa a equipe no que só gente faz.",
+    "ganchos": [
+      "{tema}: o que dá para automatizar hoje",
+      "Pare de copiar e colar: {tema}",
+      "Automação na prática: {tema}",
+      "Tarefa repetida é custo: {tema}",
+      "{tema}: o que dá para tirar da mão do time",
+      "Antes de contratar mais gente: {tema}"
+    ],
+    "pontos": [
+      {
+        "t": "Lead cai no CRM sozinho",
+        "x": "O formulário preenchido vira contato e tarefa sem ninguém digitar."
+      },
+      {
+        "t": "Distribuição por regra",
+        "x": "Leads divididos por região, serviço ou rodízio, e não por quem viu primeiro."
+      },
+      {
+        "t": "Follow-up no tempo certo",
+        "x": "Mensagem automática para quem não respondeu, sem depender de lembrança."
+      },
+      {
+        "t": "Aviso no lugar certo",
+        "x": "O vendedor recebe alerta quando um lead importante chega."
+      },
+      {
+        "t": "Relatório que se monta",
+        "x": "Os números do período ficam prontos, sem planilha manual."
+      },
+      {
+        "t": "Comece pelo gargalo",
+        "x": "Automatize primeiro a tarefa que mais consome tempo. Não tudo de uma vez."
+      }
+    ],
+    "temas": [
+      "Lead do formulário direto no CRM",
+      "Follow-up automático",
+      "Relatório semanal sem planilha",
+      "Distribuição justa de leads"
+    ],
+    "hashtags": [
+      "#automacao",
+      "#marketingautomation",
+      "#produtividade",
+      "#gestao"
+    ],
+    "dores": [
+      "A equipe gasta horas copiando dados de um lugar para outro.",
+      "Tarefa repetitiva que alguém sempre esquece de fazer.",
+      "Processo que só funciona quando a pessoa certa está presente."
+    ],
+    "mitos": [
+      {
+        "mito": "Automação é coisa de empresa grande.",
+        "verdade": "Começa pequena: uma tarefa repetida que você já odeia fazer."
+      },
+      {
+        "mito": "Automatizar tira o toque humano.",
+        "verdade": "Tira o trabalho braçal e deixa tempo para a conversa que importa."
+      }
+    ],
+    "cenas": [
+      "Imagine um formulário que cai na planilha, vira contato no CRM e avisa o vendedor sozinho.",
+      "Imagine um relatório semanal que se monta sem ninguém abrir três planilhas."
+    ],
+    "perguntas": [
+      "Qual tarefa seu time repete todo dia?",
+      "Algum dado é digitado duas vezes?",
+      "O que quebra quando alguém tira férias?"
+    ],
+    "buscas": [
+      "automação de processos empresas",
+      "automação de marketing e vendas"
+    ],
+    "arte": "fluxo",
+    "fluxo": [
+      "Gatilho",
+      "Regra",
+      "Ação",
+      "Entrega"
+    ]
+  },
+  "landing": {
+    "nome": "Landing pages que convertem",
+    "resumo": "Uma página, um objetivo, rastreamento desde o primeiro dia.",
+    "dor": "Página bonita que não gera contato.",
+    "insight": "Landing page boa tem um objetivo só e faz o visitante dar um próximo passo simples.",
+    "ganchos": [
+      "{tema}: o que muda na conversão",
+      "Landing page na prática: {tema}",
+      "Antes de mexer na página: {tema}",
+      "Sua página pede uma ação? {tema}",
+      "{tema}: o que o visitante vê em cinco segundos",
+      "Menos página, mais contato: {tema}"
+    ],
+    "pontos": [
+      {
+        "t": "Uma página, um objetivo",
+        "x": "Cada landing page convida a uma ação: pedir análise, agendar ou chamar no WhatsApp."
+      },
+      {
+        "t": "Promessa igual ao anúncio",
+        "x": "Quem clicou espera ver o que foi prometido. Mensagem diferente derruba a conversão."
+      },
+      {
+        "t": "Velocidade é conversão",
+        "x": "Página que demora a abrir perde a visita antes de mostrar a oferta."
+      },
+      {
+        "t": "Formulário curto",
+        "x": "Peça só o necessário para o primeiro contato. Cada campo extra afasta gente."
+      },
+      {
+        "t": "Prova de verdade",
+        "x": "Use depoimento e caso reais. Se ainda não tem, mostre com clareza como você trabalha."
+      },
+      {
+        "t": "Com rastreamento",
+        "x": "GA4, Pixel e Tag Manager desde o início mostram o que a página realmente entrega."
+      }
+    ],
+    "temas": [
+      "Página bonita que não converte",
+      "Formulário curto x formulário longo",
+      "Velocidade da página e conversão",
+      "A página precisa combinar com o anúncio"
+    ],
+    "hashtags": [
+      "#landingpage",
+      "#conversao",
+      "#marketingdigital",
+      "#webdesign"
+    ],
+    "dores": [
+      "Página bonita que não gera contato.",
+      "O visitante chega, olha e sai sem saber o que fazer.",
+      "Anúncio bom apontando para uma página confusa."
+    ],
+    "mitos": [
+      {
+        "mito": "Página bonita converte.",
+        "verdade": "Converte a página que deixa claro o que fazer em poucos segundos."
+      },
+      {
+        "mito": "Quanto mais informação, melhor.",
+        "verdade": "Uma página, um objetivo, uma ação."
+      }
+    ],
+    "cenas": [
+      "Imagine alguém que clica no anúncio e cai numa página com cinco botões diferentes.",
+      "Imagine uma página que demora para abrir no celular e perde a visita antes do título aparecer."
+    ],
+    "perguntas": [
+      "A página diz em uma frase o que você oferece?",
+      "Existe uma única ação principal?",
+      "Abre rápido no celular?"
+    ],
+    "buscas": [
+      "landing page conversão",
+      "taxa de conversão site empresas"
+    ],
+    "arte": "janela",
+    "fluxo": [
+      "Clique",
+      "Página",
+      "Formulário",
+      "Contato"
+    ]
+  },
+  "apps": {
+    "nome": "Apps e sistemas sob medida",
+    "resumo": "Quando a planilha já não aguenta a operação, um sistema simples resolve.",
+    "dor": "Uma planilha gigante segurando a operação inteira.",
+    "insight": "Nem toda empresa precisa de um sistema enorme. Muitas precisam de uma ferramenta simples, feita para o seu processo.",
+    "ganchos": [
+      "{tema}: o caminho mais simples",
+      "Sistema sob medida: {tema}",
+      "Quando a planilha já não basta: {tema}",
+      "Quando vale ter um app próprio? {tema}",
+      "{tema}: o sistema que cabe na sua operação",
+      "Do papel ao app: {tema}"
+    ],
+    "pontos": [
+      {
+        "t": "O processo vem antes",
+        "x": "Primeiro entendemos como a operação funciona. Só depois decidimos o que construir."
+      },
+      {
+        "t": "Comece pequeno",
+        "x": "Uma primeira versão enxuta resolve o gargalo principal e já entra em uso."
+      },
+      {
+        "t": "Feito para o seu fluxo",
+        "x": "Ferramenta que segue o seu processo, e não o contrário."
+      },
+      {
+        "t": "Integra com o que já existe",
+        "x": "CRM, WhatsApp e planilhas conversam com o sistema, sem retrabalho."
+      },
+      {
+        "t": "Acesso por perfil",
+        "x": "Cada pessoa vê o que precisa ver, com segurança."
+      },
+      {
+        "t": "Evolui com a empresa",
+        "x": "Funções novas entram conforme a necessidade aparece."
+      }
+    ],
+    "temas": [
+      "Planilha que virou sistema sem querer",
+      "Portal do cliente simples",
+      "Sistema interno enxuto",
+      "Quando não construir um app"
+    ],
+    "hashtags": [
+      "#desenvolvimentodesoftware",
+      "#sistemas",
+      "#automacao",
+      "#pequenasempresas"
+    ],
+    "dores": [
+      "Processo que vive em planilha, papel e grupo de WhatsApp.",
+      "Sistema pronto que não encaixa no jeito que a empresa trabalha.",
+      "Tarefa que só um funcionário sabe fazer, porque ninguém registrou."
+    ],
+    "mitos": [
+      {
+        "mito": "App próprio é caro e demorado.",
+        "verdade": "Começa pelo menor pedaço que resolve uma dor real e cresce depois."
+      },
+      {
+        "mito": "Sistema de prateleira serve para tudo.",
+        "verdade": "Serve até o ponto em que seu processo precisa de algo que ele não faz."
+      }
+    ],
+    "cenas": [
+      "Imagine uma equipe que registra pedidos em três lugares diferentes e confere tudo à mão.",
+      "Imagine um cliente que acompanha o próprio atendimento sem precisar perguntar."
+    ],
+    "perguntas": [
+      "Algum processo seu depende de planilha e boa vontade?",
+      "Existe uma tarefa que o time repete por falta de ferramenta?",
+      "O sistema atual acompanha o seu jeito de vender?"
+    ],
+    "buscas": [
+      "desenvolvimento de aplicativos para empresas",
+      "aplicativo sob medida pequenas empresas"
+    ],
+    "arte": "app",
+    "fluxo": [
+      "Ideia",
+      "Protótipo",
+      "App",
+      "Uso"
+    ]
+  },
+  "processo": {
+    "nome": "Como trabalhamos",
+    "resumo": "Análise, arquitetura do fluxo, implementação rastreada e ajuste contínuo.",
+    "dor": "Contratar marketing e não entender o que está sendo feito.",
+    "insight": "Quando o método é claro, o cliente sabe o que está sendo feito e por quê.",
+    "ganchos": [
+      "{tema}: como a gente trabalha",
+      "Nosso método: {tema}",
+      "Marketing com processo claro: {tema}",
+      "Processo é o que sobra quando a pessoa sai: {tema}",
+      "{tema}: o passo que ninguém escreveu",
+      "Antes de crescer: {tema}"
+    ],
+    "pontos": [
+      {
+        "t": "Análise do negócio",
+        "x": "Começamos entendendo onde os leads se perdem hoje."
+      },
+      {
+        "t": "Arquitetura do fluxo",
+        "x": "Desenhamos o caminho completo: anúncio, página, atendimento, CRM e acompanhamento."
+      },
+      {
+        "t": "Implementação rastreada",
+        "x": "Colocamos no ar com rastreamento desde o primeiro dia."
+      },
+      {
+        "t": "Tração e ajuste",
+        "x": "Ajustamos com base em dados, não em achismo."
+      },
+      {
+        "t": "Transparência",
+        "x": "Você sabe o que está sendo feito e por que está sendo feito."
+      },
+      {
+        "t": "Expectativa realista",
+        "x": "Prometemos método e acompanhamento. O resultado depende de mercado, oferta e execução."
+      }
+    ],
+    "temas": [
+      "Nosso método em 4 passos",
+      "O que acontece na primeira semana",
+      "Como a gente mede resultado",
+      "Por que começamos pela análise"
+    ],
+    "hashtags": [
+      "#marketingdeperformance",
+      "#estrategia",
+      "#pequenasempresas",
+      "#crizztammidia"
+    ],
+    "dores": [
+      "Atender bem quando dá tempo e mal quando o dia aperta.",
+      "Cada vendedor conduz a venda de um jeito diferente.",
+      "Proposta que demora tanto que o cliente esfria."
+    ],
+    "mitos": [
+      {
+        "mito": "Processo engessa o time.",
+        "verdade": "Processo claro libera o time de decidir o óbvio todo dia."
+      },
+      {
+        "mito": "Basta contratar um bom vendedor.",
+        "verdade": "Bom vendedor sem processo vira dependência de uma pessoa."
+      }
+    ],
+    "cenas": [
+      "Imagine dois vendedores atendendo o mesmo tipo de cliente e cada um seguindo uma ordem diferente.",
+      "Imagine uma proposta enviada em dois dias porque ninguém sabia quem aprovava."
+    ],
+    "perguntas": [
+      "Existe um passo a passo do primeiro contato ao fechamento?",
+      "Todos sabem quem faz o quê em cada etapa?",
+      "O processo é revisto com dados?"
+    ],
+    "buscas": [
+      "processo comercial vendas B2B",
+      "atendimento ao cliente tempo de resposta"
+    ],
+    "arte": "fluxo",
+    "fluxo": [
+      "Contato",
+      "Proposta",
+      "Fechamento",
+      "Entrega"
+    ]
+  }
+}

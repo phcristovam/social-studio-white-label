@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Studio</title>
+<link id="favicon" rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css?v=10">
+</head>
+<body>
+<div class="shell">
+  <nav class="rail" aria-label="Navegação principal">
+    <div class="brand">
+      <span id="brand-logo" class="brand-logo" aria-hidden="true"></span>
+      <div><strong>Social Studio</strong><span id="brand-nome"></span></div>
+    </div>
+    <div class="nav">
+      <button data-view="criar" class="on">Criar conteúdo</button>
+      <button data-view="tendencias">Tendências de mercado</button>
+      <button data-view="biblioteca">Biblioteca <i id="n-posts" class="count"></i></button>
+      <button data-view="calendario">Calendário</button>
+      <button data-view="equipe">Equipe de agentes</button>
+      <button data-view="marca">Marca e pilares</button>
+    </div>
+    <div class="rail-foot">
+      <div id="provider-badge" class="badge"></div>
+      <small id="versao"></small>
+    </div>
+  </nav>
+
+  <main>
+    <!-- CRIAR -->
+    <section id="v-criar" class="view on">
+      <div class="criar">
+        <form id="brief" class="panel col-form" autocomplete="off">
+          <h1>Novo conteúdo</h1>
+
+          <fieldset class="formatos">
+            <legend>Formato</legend>
+            <label><input type="radio" name="formato" value="carrossel" checked><span><b>Carrossel</b><small>6 a 10 slides</small></span></label>
+            <label><input type="radio" name="formato" value="reel"><span><b>Reel</b><small>roteiro de 30 a 45 s</small></span></label>
+            <label><input type="radio" name="formato" value="post"><span><b>Post</b><small>imagem única</small></span></label>
+          </fieldset>
+
+          <label class="field">Pilar de conteúdo
+            <select id="f-pilar"></select>
+          </label>
+
+          <label class="field">Tema
+            <textarea id="f-tema" rows="2" placeholder="Ex.: leads que somem depois do primeiro contato"></textarea>
+          </label>
+          <div id="temas-sugeridos" class="chips" aria-label="Sugestões de tema"></div>
+
+          <div class="duo">
+            <label class="field">Objetivo
+              <select id="f-objetivo">
+                <option value="educar">Educar</option>
+                <option value="autoridade">Autoridade</option>
+                <option value="engajamento">Engajamento</option>
+                <option value="leads">Gerar leads</option>
+              </select>
+            </label>
+            <label class="field" id="f-slides-wrap">Slides
+              <input id="f-slides" type="number" min="6" max="10" value="7">
+            </label>
+          </div>
+
+          <label class="field">Quem escreve
+            <select id="f-provider"></select>
+          </label>
+
+          <button id="btn-criar" class="btn btn-amber" type="submit">Criar com a equipe</button>
+
+          <ol id="team" class="team" aria-live="polite"></ol>
+        </form>
+
+        <div class="col-stage">
+          <div id="stage-empty" class="empty panel">
+            <h2>Sua equipe está pronta</h2>
+            <p>Escolha o formato, escreva o tema e clique em <b>Criar com a equipe</b>. O estrategista, o redator, o diretor de arte e o revisor de marca trabalham em sequência e entregam o conteúdo pronto para você ajustar.</p>
+          </div>
+          <div id="stage" class="stage" hidden>
+            <header class="stage-head">
+              <div>
+                <h2 id="post-titulo"></h2>
+                <p id="post-meta"></p>
+              </div>
+              <span id="post-status" class="pill"></span>
+            </header>
+            <div id="stage-slides">
+              <div class="canvas-wrap"><canvas id="canvas" aria-label="Prévia do slide"></canvas></div>
+              <div class="nav-slides">
+                <button type="button" id="prev" class="btn btn-ghost" aria-label="Slide anterior">Anterior</button>
+                <span id="slide-pos"></span>
+                <button type="button" id="next" class="btn btn-ghost" aria-label="Próximo slide">Próximo</button>
+              </div>
+              <div id="filmstrip" class="film"></div>
+            </div>
+            <div id="reel-previa" class="video-panel" hidden></div>
+            <div id="reel-video" class="video-panel" hidden></div>
+            <div id="stage-reel" hidden></div>
+          </div>
+        </div>
+
+        <aside id="editor" class="panel col-editor" hidden>
+          <div id="ed-slide"></div>
+
+          <div class="block">
+            <div class="block-h"><h3>Legenda</h3><small id="legenda-count"></small></div>
+            <textarea id="ed-legenda" rows="9"></textarea>
+            <label class="field">Hashtags
+              <input id="ed-tags" type="text">
+            </label>
+          </div>
+
+          <div class="block">
+            <div class="block-h"><h3>Revisão de marca</h3><span id="rev-pill" class="pill"></span></div>
+            <p id="rev-resumo" class="muted"></p>
+            <ul id="rev-lista" class="rev"></ul>
+          </div>
+
+          <div class="actions">
+            <button type="button" id="btn-aprovar" class="btn btn-amber">Aprovar</button>
+            <button type="button" id="btn-baixar" class="btn btn-ghost">Baixar PNGs (.zip)</button>
+            <button type="button" id="btn-baixar-um" class="btn btn-ghost">Baixar este slide</button>
+            <button type="button" id="btn-copiar" class="btn btn-ghost">Copiar legenda</button>
+            <button type="button" id="btn-roteiro" class="btn btn-ghost" hidden>Baixar roteiro (.txt)</button>
+          </div>
+          <p id="save-state" class="muted small">Tudo salvo.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TENDÊNCIAS -->
+    <section id="v-tendencias" class="view">
+      <header class="page-h"><h1>Tendências de mercado</h1></header>
+      <p class="lead">Escolha o pilar e a equipe monta temas completos com base no que o mercado está comentando nesta semana. Clique em <b>Usar este tema</b> para levar a ideia direto para o Criar conteúdo.</p>
+      <div class="panel trend-bar">
+        <label class="field">Pilar de conteúdo
+          <select id="t-pilar"></select>
+        </label>
+        <button type="button" class="btn btn-ghost" id="t-atualizar">Atualizar</button>
+      </div>
+      <p id="t-aviso" class="muted small"></p>
+      <div id="t-lista" class="cards trend-cards"></div>
+      <h2 class="sub" id="t-noticias-h" hidden>Manchetes da semana usadas como base</h2>
+      <ul id="t-noticias" class="news"></ul>
+    </section>
+
+    <!-- BIBLIOTECA -->
+    <section id="v-biblioteca" class="view">
+      <header class="page-h"><h1>Biblioteca</h1>
+        <select id="lib-filtro"><option value="">Todos os status</option><option value="rascunho">Rascunhos</option><option value="aprovado">Aprovados</option></select>
+      </header>
+      <div id="lib-grid" class="lib"></div>
+    </section>
+
+    <!-- CALENDÁRIO -->
+    <section id="v-calendario" class="view">
+      <header class="page-h"><h1>Calendário editorial</h1></header>
+      <form id="plan-form" class="panel plan">
+        <label class="field">Começar em
+          <input type="date" id="plan-inicio">
+        </label>
+        <label class="field">Semanas
+          <select id="plan-semanas"><option>1</option><option selected>2</option><option>3</option><option>4</option></select>
+        </label>
+        <label class="field">Posts por semana
+          <select id="plan-por"><option>2</option><option selected>3</option><option>4</option><option>5</option></select>
+        </label>
+        <button class="btn btn-amber" type="submit" id="btn-plan">Planejar com a equipe</button>
+        <a class="btn btn-ghost" href="/api/calendar.ics" download>Exportar para agenda (.ics)</a>
+      </form>
+      <div id="cal-lista"></div>
+    </section>
+
+    <!-- EQUIPE -->
+    <section id="v-equipe" class="view">
+      <header class="page-h"><h1>Equipe de agentes</h1></header>
+      <p class="lead">Cada agente é um arquivo de texto em <code>.claude/agents</code> e cada skill é uma pasta em <code>.claude/skills</code>. Editar esses arquivos muda o comportamento da equipe, tanto aqui no estúdio quanto no Claude Code.</p>
+      <div id="agentes" class="cards"></div>
+      <h2 class="sub">Skills</h2>
+      <div id="skills" class="cards"></div>
+    </section>
+
+    <!-- MARCA -->
+    <section id="v-marca" class="view">
+      <header class="page-h"><h1>Marca e pilares</h1></header>
+      <div id="marca"></div>
+    </section>
+  </main>
+</div>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="render.js?v=12"></script>
+<script src="zip.js?v=3"></script>
+<script src="setup.js?v=1"></script>
+<script src="app.js?v=11"></script>
+</body>
+</html>

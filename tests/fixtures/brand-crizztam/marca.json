@@ -1,0 +1,124 @@
+{
+  "nome": "Crizztam Mídia",
+  "fundador": "Pedro Cristovam",
+  "site": "crizztam-midia.vercel.app",
+  "siteCompleto": "https://crizztam-midia.vercel.app/",
+  "whatsapp": "+55 27 98178-6015",
+  "whatsappLink": "https://wa.me/5527981786015",
+  "handle": "",
+  "handleNota": "Preencha o @ do Instagram aqui quando for definido. Enquanto estiver vazio, os CTAs usam 'link na bio'.",
+  "posicionamento": "Agência de marketing de performance para pequenas e médias empresas no Brasil. Conecta landing pages, tráfego pago, CRM, automações e inteligência artificial num único fluxo para captar, atender e converter leads.",
+  "bordao": "Estrutura, não postagem.",
+  "publico": "Donos e gestores de pequenas e médias empresas que já investem (ou pensam em investir) em marketing e sentem que os leads se perdem no caminho.",
+  "tom": [
+    "Direto e simples, sem jargão desnecessário",
+    "Consultivo: explica o porquê antes de vender",
+    "Sóbrio e confiante, sem exagero e sem promessa de milagre",
+    "Frases curtas, voz ativa, português do Brasil"
+  ],
+  "servicos": [
+    "Landing pages",
+    "Tráfego pago (Google Ads e Meta Ads)",
+    "IA e bots de conversação",
+    "Automações de marketing",
+    "CRM estruturado",
+    "Aplicações e apps sob medida"
+  ],
+  "naoFazemos": [
+    "Gestão de redes sociais",
+    "Calendário de postagens",
+    "Criação de conteúdo para o feed de clientes"
+  ],
+  "nota": "Este estúdio cria o conteúdo do PRÓPRIO perfil da Crizztam. Não é um serviço vendido a clientes, por isso o conteúdo nunca deve oferecer gestão de redes sociais.",
+  "regras": [
+    "Nunca usar travessão (nem o longo nem o curto). Use vírgula, dois-pontos ou ponto.",
+    "Nunca prometer resultado, faturamento ou prazo. Prometer método e acompanhamento.",
+    "Nunca inventar número, depoimento, cliente ou case. Dado só se for real e verificável.",
+    "Não ler URL em voz alta nos vídeos. Falar 'link na bio'.",
+    "Não vender gestão de redes sociais nem calendário de postagens (a Crizztam não faz).",
+    "Afirmações como 'perfil verificado', 'atendimento 24 horas' e '8+ anos' só entram depois de confirmadas.",
+    "Emoji com muita moderação (no máximo 2 por legenda).",
+    "Todo conteúdo termina com um CTA claro e único."
+  ],
+  "termosProibidos": [
+    "garantido",
+    "garantimos",
+    "sem risco",
+    "100%",
+    "milagre",
+    "dobrar suas vendas",
+    "triplicar",
+    "fique rico"
+  ],
+  "claimsAConfirmar": [
+    "perfil verificado",
+    "atendimento 24 horas",
+    "8+ anos",
+    "anos de experiência"
+  ],
+  "cta": {
+    "leads": "Quer saber onde seus leads se perdem? Peça a análise gratuita. Link na bio.",
+    "autoridade": "Salve este post para consultar depois e siga para ver o próximo.",
+    "engajamento": "E na sua empresa, onde o lead mais se perde? Conta nos comentários.",
+    "educar": "Se fez sentido, envie para quem cuida do marketing da sua empresa."
+  },
+  "visual": {
+    "paleta": {
+      "veludo": "#18151D",
+      "prata": "#D8D5DE",
+      "ambar": "#FFB21E",
+      "ambarClaro": "#FFC955",
+      "ambarProfundo": "#E69500",
+      "tinta": "#1A1720",
+      "mudo": "#9E9BA4"
+    },
+    "regraDeUso": "60% Preto Veludo, 30% Prata Lunar, 10% Âmbar Letreiro (acento, nunca fundo de texto longo).",
+    "fontes": {
+      "titulo": {
+        "familia": "Archivo",
+        "arquivo": "assets/fonts/archivo.woff2",
+        "peso": "500 900",
+        "stretch": "100% 120%"
+      },
+      "texto": {
+        "familia": "Manrope",
+        "arquivo": "assets/fonts/manrope.woff2",
+        "peso": "200 800"
+      }
+    },
+    "marcaDagua": "Barra âmbar curta acima dos títulos, igual à do site.",
+    "temasDeSlide": [
+      "veludo",
+      "prata",
+      "ambar"
+    ],
+    "nomesCores": {
+      "veludo": "Preto Veludo",
+      "prata": "Prata Lunar",
+      "ambar": "Âmbar Letreiro"
+    },
+    "logo": {
+      "escuro": "assets/cm-tile.png",
+      "claro": "assets/cm-black.png",
+      "mono": false
+    }
+  },
+  "configurado": true,
+  "nomeCurto": "Crizztam",
+  "responsavel": "Pedro Cristovam",
+  "categoria": "marketing",
+  "ofertaEntrada": "Análise gratuita",
+  "botoes": {
+    "leads": "Análise gratuita",
+    "autoridade": "Siga a Crizztam",
+    "engajamento": "Comente aqui",
+    "educar": "Link na bio"
+  },
+  "padroesProibidos": [
+    "gest[aã]o de redes( sociais)?",
+    "social media",
+    "calend[aá]rio de (postagens|posts|conte[uú]do)",
+    "cuidamos (das|do) (suas )?redes"
+  ],
+  "hashtagBase": "#crizztammidia"
+}

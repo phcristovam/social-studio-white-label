@@ -1,0 +1,17 @@
+{
+  "name": "social-studio-white-label",
+  "version": "0.1.0",
+  "description": "Estúdio de criação de conteúdo para redes sociais, white label: o instalador informa empresa, logo, identidade visual, categoria e serviços, e o estúdio gera carrosséis, reels em vídeo e posts na marca dele.",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "e2e": "node scripts/e2e.mjs",
+    "test": "node --import ./tests/env.mjs --test tests/guard.test.js tests/pipeline.test.js tests/api.test.js tests/llm.test.js tests/trends.test.js tests/video.test.js",
+    "setup": "node scripts/setup.mjs"
+  }
+}
